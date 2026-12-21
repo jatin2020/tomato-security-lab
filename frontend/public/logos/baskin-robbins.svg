@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="98" fill="#FFFFFF"/>
+  <circle cx="100" cy="100" r="92" fill="none" stroke="#F04E98" stroke-width="6"/>
+  <text x="100" y="98" text-anchor="middle" fill="#003DA5" font-family="system-ui,sans-serif" font-weight="900" font-size="52">B<tspan fill="#F04E98">R</tspan></text>
+  <text x="100" y="132" text-anchor="middle" fill="#003DA5" font-family="system-ui,sans-serif" font-weight="800" font-size="16" letter-spacing="1">BASKIN ROBBINS</text>
+  <text x="100" y="156" text-anchor="middle" fill="#F04E98" font-family="system-ui,sans-serif" font-weight="800" font-size="14">31 FLAVORS</text>
+</svg>

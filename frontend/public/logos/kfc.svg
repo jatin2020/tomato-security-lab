@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs><clipPath id="c"><circle cx="100" cy="100" r="96"/></clipPath></defs>
+  <circle cx="100" cy="100" r="98" fill="#FFFFFF"/>
+  <g clip-path="url(#c)">
+    <rect x="0" y="0" width="38" height="200" fill="#E4002B"/>
+    <rect x="162" y="0" width="38" height="200" fill="#E4002B"/>
+    <rect x="52" y="0" width="16" height="200" fill="#E4002B" opacity="0.12"/>
+    <rect x="132" y="0" width="16" height="200" fill="#E4002B" opacity="0.12"/>
+  </g>
+  <circle cx="100" cy="100" r="94" fill="none" stroke="#E4002B" stroke-width="5"/>
+  <path d="M72 58 h56 l-6 42 h-44 z" fill="#E4002B"/>
+  <rect x="68" y="52" width="64" height="9" rx="4" fill="#1C1C1C"/>
+  <text x="100" y="140" text-anchor="middle" fill="#1C1C1C" font-family="Impact,system-ui,sans-serif" font-weight="900" font-size="44" letter-spacing="2">KFC</text>
+  <text x="100" y="162" text-anchor="middle" fill="#E4002B" font-family="system-ui,sans-serif" font-weight="700" font-size="11" letter-spacing="1.5">FINGER LICKIN' GOOD</text>
+</svg>

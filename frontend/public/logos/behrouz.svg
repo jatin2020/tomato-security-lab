@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="98" fill="#3B1024"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#D4AF37" stroke-width="3"/>
+  <path d="M62 82 L76 54 L100 72 L124 54 L138 82 Z" fill="#D4AF37"/>
+  <text x="100" y="124" text-anchor="middle" fill="#D4AF37" font-family="Georgia,serif" font-weight="700" font-size="25" letter-spacing="2">BEHROUZ</text>
+  <text x="100" y="148" text-anchor="middle" fill="#F8E6B0" font-family="system-ui,sans-serif" font-weight="600" font-size="12" letter-spacing="3">ROYAL BIRYANI</text>
+</svg>
