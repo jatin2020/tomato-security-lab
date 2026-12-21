@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="98" fill="#702082"/>
+  <circle cx="100" cy="100" r="90" fill="none" stroke="#FF00A0" stroke-width="3" opacity="0.5"/>
+  <path d="M100 38 C78 38, 66 56, 62 84 L54 110 H146 L138 84 C134 56, 122 38, 100 38 Z" fill="#FFD100"/>
+  <circle cx="100" cy="116" r="11" fill="#FF00A0"/>
+  <path d="M62 104 Q100 92 138 104" stroke="#702082" stroke-width="5" fill="none"/>
+  <text x="100" y="156" text-anchor="middle" fill="#FFFFFF" font-family="system-ui,sans-serif" font-weight="900" font-size="24" letter-spacing="1">TACO BELL</text>
+</svg>

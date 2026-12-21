@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="98" fill="#B31B1B"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#F6C945" stroke-width="4"/>
+  <ellipse cx="100" cy="96" rx="74" ry="34" fill="#F6C945"/>
+  <text x="100" y="104" text-anchor="middle" fill="#9E0B0F" font-family="Georgia,serif" font-weight="900" font-size="23">Haldiram's</text>
+  <text x="100" y="156" text-anchor="middle" fill="#F6C945" font-family="system-ui,sans-serif" font-weight="700" font-size="12" letter-spacing="2">NAGPUR • TRADITION</text>
+</svg>

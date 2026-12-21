@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="98" fill="#FF7500"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#FFFFFF" stroke-width="3" opacity="0.4"/>
+  <path d="M68 62 C78 44, 122 44, 132 62 C142 80, 124 94, 100 94 C76 94, 58 80, 68 62 Z" fill="#FFFFFF"/>
+  <path d="M84 72 C92 60, 112 62, 116 74 C104 82, 90 80, 84 72 Z" fill="#C8102E"/>
+  <text x="100" y="132" text-anchor="middle" fill="#FFFFFF" font-family="system-ui,sans-serif" font-weight="900" font-size="28" letter-spacing="0.5">POPEYES</text>
+  <text x="100" y="154" text-anchor="middle" fill="#FFF3E0" font-family="system-ui,sans-serif" font-weight="700" font-size="11" letter-spacing="1.5">LOUISIANA KITCHEN</text>
+</svg>

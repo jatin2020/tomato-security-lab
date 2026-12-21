@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="98" fill="#F5EBDC"/>
+  <path d="M44 74 C44 44, 156 44, 156 74 Z" fill="#FF8732"/>
+  <circle cx="80" cy="58" r="2.5" fill="#F5EBDC"/>
+  <circle cx="100" cy="54" r="2.5" fill="#F5EBDC"/>
+  <circle cx="120" cy="59" r="2.5" fill="#F5EBDC"/>
+  <text x="100" y="102" text-anchor="middle" fill="#D62300" font-family="system-ui,sans-serif" font-weight="900" font-size="25" letter-spacing="0.5">BURGER</text>
+  <text x="100" y="128" text-anchor="middle" fill="#D62300" font-family="system-ui,sans-serif" font-weight="900" font-size="29" letter-spacing="1">KING</text>
+  <path d="M44 138 H156 C156 162, 44 162, 44 138 Z" fill="#FF8732"/>
+</svg>

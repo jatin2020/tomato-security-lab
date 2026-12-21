@@ -1,0 +1,15 @@
+{
+  "name": "query-merge",
+  "version": "0.4.2",
+  "description": "Lightweight nested query string parser for storefront preferences",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "license": "MIT"
+}

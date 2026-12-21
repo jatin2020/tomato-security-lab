@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="98" fill="#FFFFFF"/>
+  <circle cx="100" cy="100" r="93" fill="none" stroke="#FF671F" stroke-width="8"/>
+  <circle cx="100" cy="64" r="24" fill="#DA1884"/>
+  <circle cx="100" cy="64" r="9" fill="#FFFFFF"/>
+  <path d="M84 52 q6 -5 12 0 M106 54 q5 4 9 0 M88 76 q6 5 12 0" stroke="#FFD100" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <text x="100" y="124" text-anchor="middle" fill="#FF671F" font-family="system-ui,sans-serif" font-weight="900" font-size="28" letter-spacing="0.5">DUNKIN'</text>
+  <text x="100" y="148" text-anchor="middle" fill="#DA1884" font-family="system-ui,sans-serif" font-weight="800" font-size="16" letter-spacing="2">DONUTS</text>
+</svg>

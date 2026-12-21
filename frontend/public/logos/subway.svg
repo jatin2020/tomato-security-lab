@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="98" fill="#00543D"/>
+  <path d="M40 72 H130 L146 86 L130 100 H40 Z" fill="#FFC600" opacity="0.22"/>
+  <text x="100" y="106" text-anchor="middle" fill="#FFC600" font-family="system-ui,sans-serif" font-weight="900" font-size="32" letter-spacing="1">SUB<tspan fill="#FFFFFF">WAY</tspan></text>
+  <path d="M46 122 H154" stroke="#8BC53F" stroke-width="6" stroke-linecap="round"/>
+  <text x="100" y="148" text-anchor="middle" fill="#8BC53F" font-family="system-ui,sans-serif" font-weight="700" font-size="12" letter-spacing="2">EAT FRESH</text>
+</svg>

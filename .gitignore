@@ -1,0 +1,27 @@
+# Environment & local certificates
+.env
+backend/certs/*.crt
+
+# Python / Backend
+backend/.venv/
+**/__pycache__/
+**/*.py[cod]
+backend/.pytest_cache/
+*.db
+*.sqlite*
+backend/logs/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
