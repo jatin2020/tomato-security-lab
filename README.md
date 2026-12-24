@@ -1,6 +1,6 @@
 # Tomato — Full-Stack Food Delivery Application
 
-Tomato is a Zomato-inspired food delivery web application built with **Next.js (TypeScript + Tailwind CSS)**, **FastAPI**, **PostgreSQL**, **Docker**, and **Razorpay** payments. This clean, fully functional baseline is ready for Phase 2 OWASP Top 10 security lab scenarios.
+Tomato is a full-stack food delivery web application built with **Next.js (TypeScript + Tailwind CSS)**, **FastAPI**, **PostgreSQL**, **Docker**, and **Razorpay** payments. This clean, fully functional baseline is ready for Phase 2 OWASP Top 10 security lab scenarios.
 
 ## Features
 - **20 Restaurant Brands**:
