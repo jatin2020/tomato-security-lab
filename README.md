@@ -35,3 +35,7 @@ docker compose up --build -d
 cd backend
 .venv/bin/python -m pytest -v
 ```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
